@@ -1,3 +1,7 @@
+# Adaptive Median Lab — Real-Time Web Demo
+
+**Interactive browser-based comparison of Standard Median Filter (SMF) and Adaptive Median Filter (AMF) for removing salt & pepper noise in real time, adapted from [`zenoxyn/adaptive-median-filter`](https://github.com/zenoxyn/adaptive-median-filter) and ready to deploy on Vercel.**
+
 <div align="center">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -8,10 +12,6 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
 </div>
-
-# Adaptive Median Lab — Real-Time Web Demo
-
-**Interactive browser-based comparison of Standard Median Filter (SMF) and Adaptive Median Filter (AMF) for removing salt & pepper noise in real time, adapted from [`zenoxyn/adaptive-median-filter`](https://github.com/zenoxyn/adaptive-median-filter) and ready to deploy on Vercel.**
 
 ## Overview
 

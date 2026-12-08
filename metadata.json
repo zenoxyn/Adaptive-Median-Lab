@@ -1,0 +1,6 @@
+{
+  "name": "Adaptive Median Lab",
+  "description": "Demo interaktif real-time Adaptive Median Filter (AMF) vs Standard Median Filter (SMF) untuk meredam noise Salt & Pepper pada citra digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
